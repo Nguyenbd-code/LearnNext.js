@@ -1,4 +1,3 @@
-// src/components/ClientLayout.tsx
 'use client';
 
 import TopMenu from './TopMenu';

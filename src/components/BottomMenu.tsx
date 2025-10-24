@@ -21,7 +21,11 @@ export default function BottomMenu() {
           </Col>
           <Col md={4}>
             <h5>Contact</h5>
-            <p>123 Main St, Honolulu<br />Phone: (808) 123-4567</p>
+            <p>
+              123 Main St, Honolulu
+              <br />
+              Phone: (808) 123-4567
+            </p>
           </Col>
         </Row>
       </Container>
